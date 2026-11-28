@@ -37,3 +37,8 @@ Baseline: Revision 1 (`Italy_Pension_Substack_Kit_Final.zip`).
 - Replaced the differing-duration scenarios with Moderate (15.5%), Balanced (15.0%), Intensive (14.0%), all ending in 2046, using approved constant progressive inflation shares and fixed-entry marginal blocks.
 - Recomputed annual, endpoint, individual and sensitivity outputs; corrected the scenario-specific target field and added the individual marginal-block CSV and regression assertions.
 - Regenerated the native spreadsheet charts, policy image and HTML/TXT; clarified the shared horizon, near-target rounding, denominator growth calculation and legal/model limitations. Replaced outdated validation notes. No remote publication performed.
+
+# Revision 7 — approved editorial conclusion
+
+- Replaced the conclusion with the two user-approved paragraphs in the HTML (including clipboard template), TXT and build source. All other article sections and quantitative files are unchanged from Rev6 Audited.
+- Included the separately prepared native Excel cover chart and its PNG. No external publication performed.

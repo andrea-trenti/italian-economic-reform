@@ -15,3 +15,6 @@ The model uses the 2024 INPS grouped distribution represented by class means, no
 
 ## Publication checks
 14 numbered figures (15 native spreadsheet charts) plus one spreadsheet-rendered policy table. Workbook data are editable; images are spreadsheet-engine renders, not generated images. Article HTML embeds the figures and provides upload markers in its copy template. The actual Microsoft Excel desktop and Substack paste workflows have not been tested. No remote update or Substack publication performed as part of this audit.
+
+## Rev7 editorial update
+The Rev6 numerical audit remains applicable: model, CSVs, figure PNGs and main workbook are byte-identical. Rev7 updates only the conclusion, build source and publication notes, and adds the separately prepared Excel cover. No new external source or browser test was performed.

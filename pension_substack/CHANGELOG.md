@@ -25,3 +25,15 @@ Baseline: Revision 1 (`Italy_Pension_Substack_Kit_Final.zip`).
 - Smoothed the Accelerated trajectory while preserving the 2036 endpoint, 14% target and ordered cumulative real losses. Gradual and Balanced unchanged.
 - Simplified annual marginal-rate table: positive nominal adjustments expressed as a share of inflation, zero as freeze, negative adjustments as nominal cuts. Real losses remain explicit.
 - Updated affected model outputs, narrative and charts only.
+
+# Revision 5 — constant annual adjustments
+
+- Replaced annual endpoint-driven optimisation with fixed inflation shares and fixed-entry marginal blocks. Removed lifetime caps, recomputed all quantitative outputs and preserved the prior moderate individual examples. Pension-only endpoints no longer forced to 14%; growth requirements and fiscal savings updated accordingly.
+- Reviewed full editorial text; revised affected passages and selected headings, preserved chapter and figure order. Added author disclaimer and a spreadsheet-rendered policy table.
+- Recreated all 14 figures with native editable spreadsheet charts, exported corresponding PNGs from the spreadsheet engine, and added a reproducible chart script and workbook. Source captions retained during clipboard copy. See VALIDATION.md for audit limits.
+
+# Revision 6 — common twenty-year horizon (audited)
+
+- Replaced the differing-duration scenarios with Moderate (15.5%), Balanced (15.0%), Intensive (14.0%), all ending in 2046, using approved constant progressive inflation shares and fixed-entry marginal blocks.
+- Recomputed annual, endpoint, individual and sensitivity outputs; corrected the scenario-specific target field and added the individual marginal-block CSV and regression assertions.
+- Regenerated the native spreadsheet charts, policy image and HTML/TXT; clarified the shared horizon, near-target rounding, denominator growth calculation and legal/model limitations. Replaced outdated validation notes. No remote publication performed.

@@ -1,0 +1,223 @@
+Italy’s Pension Problem Is Bigger Than Its Pensions
+Why retirement absorbs so much of Italy’s national income, what happens around 2041, and how pension reform and a stronger economy could share the burden.
+Imagine an Italian pensioner receiving €6,000 a month. A proposal to reduce that pension by 10% sounds simple enough. But if the first two times the minimum pension are protected, and the reduction applies only to the portion above five times the minimum, the calculation produces a very different result. The distinction is worth several billion euros when applied to a national pension system.
+
+
+That is a good place to start. Italy devotes a much larger share of national income to pensions than most of Europe, yet some countries still manage to provide comparable, or even higher, retirement incomes. Why is that? And how much could Italy realistically save without placing an unreasonable burden on pensioners?
+
+
+The largest numbers in the room
+
+
+The April 2026 public-finance document (https://documenti.camera.it/leg19/dossier/testi/DFP19.htm) projects €352.4 billion of pension expenditure in 2026, against €1.185 trillion of total general-government expenditure. Almost 30% of the public budget is therefore absorbed by pensions alone. At that scale, retirement spending is central to any discussion of Italy’s public finances.
+
+
+[INSERT CHART 01 — 01.png]
+
+
+The INPS register gives a closer view of the people receiving pensions. At the end of 2025, INPS recorded (https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.10.osservatorio-su-prestazioni-pensionistiche-e-beneficiari-i-dati-2025.html) 23.18 million pension benefits held by 16.41 million recipients, with an annualised value of €372.45 billion. Roughly 32% of recipients held more than one benefit. The register includes assistance and compensation benefits as well as contributory pensions, so its total is not interchangeable with the national-accounts figure. Treating benefits as people, or adding the two totals together, would distort the analysis.
+
+
+On the harmonised European social-protection measure, Eurostat’s pension dataset (https://ec.europa.eu/eurostat/databrowser/view/spr_exp_pens/default/table?lang=en) puts Italy at about 15.85% of GDP in 2024 and the EU at 12.57%, as reported in a published extraction of the dataset (https://www.silverdatalab.com/studies/pension-spending-in-the-eu). The difference, 3.28 percentage points, is a useful reference, rather than an official target that every country ought to meet. At an economy of roughly €2.3 trillion, a single percentage point of GDP is worth approximately €23 billion.
+
+
+[INSERT CHART 02 — 02.png]
+
+
+The European pension paradox
+
+
+Northern Europeans often receive part of their retirement income privately. Including those payments still leaves a sizeable gap. The OECD’s 2025 pension report (https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/private-expenditure-on-pensions_0b7f2d41.html) records combined public and private benefit expenditure of 16.6% of GDP in Italy, compared with 11.5% in Germany, 10.2% in the Netherlands and 9.5% in Denmark, for 2021. France, whose observation is from 2022, stands at 13.7%. These figures come from a different statistical framework from Eurostat, so the two series should not be spliced together.
+
+
+[INSERT CHART 03 — 03.png]
+
+
+Individual retirement income is a separate question. In the OECD’s model of future pension entitlements (https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/net-pension-replacement-rates_a7a9e376.html), a full-career worker earning the national average would retain 79% of net earnings in Italy, compared with 96% in the Netherlands, 77.1% in Denmark and 53.3% in Germany. These estimates concern future entitlements under different retirement ages: the model assumes 70 in Italy and the Netherlands, 74 in Denmark and 67 in Germany. Nor do the figures capture all voluntary saving or household wealth.
+
+
+[INSERT CHART 04 — 04.png]
+
+
+How well people live in retirement depends on housing costs, taxes, health services, household composition and other income. Eurostat’s 2023 old-age pension data (Figure 5) (https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Social_protection_statistics_-_pension_expenditure_and_pension_beneficiaries) put annual gross expenditure per beneficiary at €21,100 in Italy, €30,500 in Denmark, €25,400 in the Netherlands, €17,700 in Germany and €17,300 across the EU. In purchasing power standards (PPS), the same amounts are approximately 21,300, 21,200, 20,900, 18,000 and 17,300, respectively. Italy is above the EU average, but close to Denmark and the Netherlands on this measure. These data exclude anticipated and partial pensions. Relative to the 2023 average full-time adjusted gross salary, the Italian amount is roughly 64% (€32,749), compared with 45% in Denmark (€67,604) and 35% in Germany (€50,998), using Eurostat salary data (https://ec.europa.eu/eurostat/databrowser/view/nama_10_fte/default/table?lang=en). These cross-sectional ratios are not individual replacement rates. The OECD’s relative old-age poverty measure (https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/old-age-income-poverty_3cd946d7.html) places Italy at 12%, while the Netherlands and Denmark are at 5% or below. A high national pension bill is no guarantee that protection reaches the people who need it most.
+
+
+The denominator matters
+
+
+The arithmetic behind pension spending is straightforward. Total expenditure is the number of recipients multiplied by their average pension. GDP, meanwhile, is the number of workers multiplied by the output produced per worker. Divide the first quantity by the second and the sources of the problem become clearer.
+
+
+Pension spending / GDP = (pensioners / workers) × (average pension / GDP per worker).
+
+
+Consider two economies of 100 people. One has 40 workers producing €90,000 each and 27 pensioners receiving €21,000 each. Pensions absorb 15.75% of its output. The second has 50 workers producing €120,000 each and 22 pensioners receiving €25,000 each. Despite higher individual pensions, the bill is only 9.17% of output. Both economies are hypothetical.
+
+
+Italy’s employment rate among people aged 20 to 64 was 67.6% in 2025, against 76.1% in the EU and 83.4% in the Netherlands, according to Eurostat (https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_-_annual_statistics). Holding the working-age population, output per worker and pension bill fixed, a rise from 67.6% to 76.1% would increase output by about 12.6%. In practice, new workers may have different hours and productivity, and eventually acquire pension entitlements themselves. The calculation holds those variables fixed.
+
+
+[INSERT CHART 05 — 05.png]
+
+
+Ageing makes the denominator problem harder. More people leave employment, fewer young people replace them, and benefits may be paid for longer. The participation shortfall is concentrated among women: in 2025, 58.0% were employed in Italy against 71.3% in the EU; the corresponding male rates were 77.1% and 80.9%. Istat’s historical labour analysis (https://www.istat.it/produzione-editoriale/lavoro/) also reports that the employment-rate gap between the centre-north and the south widened from 7 to 19 percentage points between 1977 and 2025. Productivity matters independently of participation: Istat estimates (https://www.istat.it/comunicato-stampa/misure-di-produttivita-anni-1995-2024/) average annual labour productivity growth of just 0.3% in the measured market sectors from 1995 to 2024. All three affect the resources available to support retirement.
+
+
+Thirty years of reform, still working their way through the system
+
+
+Italy began reforming its pension system decades ago. The earnings-related rules that preceded the 1995 Dini reform generally credited 2% of pensionable earnings per year of service, within applicable limits. A 40-year career could therefore yield 80% of pensionable earnings. Higher earnings bands and some occupational schemes had different rules. Pensionable earnings were based on reference-period salaries, rather than necessarily the last payslip. The 1992 Amato reform had already changed important elements of the system. The INPS calculation guide (https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.49949.il-calcolo-della-pensione.html) explains the subsequent transition.
+
+
+Dini introduced a notional defined-contribution system. For employees, the standard computation rate is 33% of eligible earnings. Contributions are credited to a notional account and revalued using nominal GDP growth; at retirement a conversion coefficient turns the accumulated balance into an annual pension. This is still a pay-as-you-go system. There is no individual portfolio of securities backing the INPS balance.
+
+
+Workers who had at least 18 years of contributions by the end of 1995 initially retained earnings-related accrual. Those with fewer years moved to the contribution-based method for service from 1996. The 2011 Fornero reform extended the new calculation to service from 2012 for the previously protected group, alongside changes to retirement eligibility. Previously accrued earnings-related rights were not simply erased.
+
+
+To illustrate the difference, assume 40 years of service, pensionable earnings of €40,000 and an equivalent revalued contribution base of €30,000 per year. Using the 2025–26 conversion coefficient (https://www.lavoro.gov.it/notizie/pagine/aggiornamento-coefficienti-di-trasformazione-del-montante-contributivo) of 5.608% at age 67, the entirely earnings-related calculation yields €32,000 annually; the entirely contribution-based calculation yields €22,208. Mixed careers fall between them under these particular assumptions. Different wage histories or conversion coefficients can change the ordering and size of the difference. Individual results depend on career histories.
+
+
+[INSERT CHART 06 — 06.png]
+
+
+Why 2041 matters
+
+
+The official public-finance projection (https://documenti.camera.it/leg19/dossier/testi/DFP19.htm) reaches 17.1% of GDP in 2041 and remains there through 2044, before falling to 16.2% in 2050 and 14% in 2070. The main reason for the increase is the retirement of large baby-boom cohorts relative to the working population. The contribution-based system is already in force, but its effects are gradual as new pensions replace older ones. Around 2041, demographic pressure is projected to peak as the gradual effects of earlier reforms become more visible.
+
+
+[INSERT CHART 07 — 07.png]
+
+
+The baseline already incorporates earlier pension reforms. Counting the future disappearance of earnings-related pensions as a new saving would count the same reform twice.
+
+
+A pension is not a single block
+
+
+The next question is how much indexation reform can achieve. The ordinary minimum pension for 2026 (https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.12.pensioni-2026-i-nuovi-importi-e-le-date-di-pagamento.html) is €611.85 per month. Every recipient in this experiment retains the full real value of the first two times that minimum, or €1,223.70 in 2026 purchasing power. Higher blocks receive progressively stricter treatment, never applied to the entire pension. Protecting three minima would make the 14% target unattainable in all three scenarios under the revised cumulative limits, even with extreme cuts above that threshold. The ordinary 2026 rules protect the first four minima through 100% indexation, then recognise 90% and 75% on the next blocks. The November 2026 decree (https://www.gazzettaufficiale.it/eli/id/2026/11/24/26A06133/SG) sets provisional 2027 inflation adjustment at 3.2%; Article 55 of the draft 2027 budget (https://documenti.camera.it/leg19/dossier/Testi/ID0016vol1.htm) proposes tighter whole-benefit bands for one year, with estimated net savings of €885 million in each of 2027–29. As of 27 November it remained a proposal; the simulations below use marginal blocks instead.
+
+
+[INSERT CHART 08 — 08.png]
+
+
+Take the ten-times-minimum pension of €6,118.50. Its top block is €3,059.25. A 10% cut on that block reduces the total by €305.93 before indexation elsewhere, half the amount of a cut applied to the entire cheque. All lower blocks are calculated separately. If the first two minima rise by 2%, they contribute €24.47 to the increase in the overall pension, even for this high-income recipient. With 2% inflation, recognising 100%, 75%, 50%, 25% or none of inflation means nominal increases of 2%, 1.5%, 1%, 0.5% or zero before any separate nominal reduction. Freezing a payment alone reduces its real value by 1.96% in one year.
+
+
+The national calculation uses the eleven income groups in INPS’s 2024 beneficiary table, Table 7 (https://servizi2.inps.it/servizi/osservatoristatistici/api/getAllegato/?idAllegato=1007). Each group is represented by its mean annual pension income, converted into a thirteen-payment equivalent and rescaled to the 2026 minimum. The underlying table covers combined pension income per person, including some benefits outside the proposed reform’s likely scope. The resulting shares are approximate because the calculation uses grouped income rather than individual records.
+
+
+[INSERT CHART 09 — 09.png]
+
+
+The grouped reconstruction places 58.6% of pension income in the protected first two minima. Only 7.8% lies in the top marginal block. This explains why even a large percentage adjustment on high pensions produces much less aggregate saving than might be expected from looking at the entire incomes of high-pension recipients.
+
+
+Three paths to 14% of GDP
+
+
+Starting in 2027, the gradual, balanced and accelerated reforms aim to bring combined pension spending to 14% of GDP in twenty, fifteen and ten years, respectively. All three use the existing GDP projection. The first two minimum pensions retain their purchasing power throughout. To keep the real losses ordered by the severity of each scenario, the cumulative reductions are limited to 35%, 41% and 42% of the original pension, and to 54%, 55% and 57% of the original amount above two minima. The lower of the two limits applies. These are modelling constraints; their social and legal acceptability would require separate examination.
+
+
+Over each reform period, the share of inflation recognised on the successive blocks gradually moves towards 100%, 75%, 50%, 25% and zero. Even freezing every euro above two minima would still leave combined spending at 15.83%, 16.33% and 16.00% at the three endpoints, so getting down to 14% requires some explicit nominal cuts as well. The table keeps the summary simple: each cell shows the annual nominal change for that block and the corresponding annual real loss under 2% inflation. On the protected block, the nominal change is always +2.0%. On the higher blocks, the schedule tightens over time. When the nominal figure turns negative, the pension block is being cut rather than merely under-indexed. The full year-by-year schedule remains available in the research files.
+
+
+Annual pension adjustment by income band (assuming 2% inflation)
+ | Portion of pension; Multiple of minimum | Gradual; 20 years | Balanced; 15 years | Accelerated; 10 years |
+ | 0–2× | Nominal: +2.0%; Real loss: 0% | Nominal: +2.0%; Real loss: 0% | Nominal: +2.0%; Real loss: 0% |
+ | 2–3× | Nominal: +0.4% to −35.5%; Real loss: 1.5–36.8% | Nominal: −0.1% to −52.6%; Real loss: 2.0–53.5% | Nominal: −3.2% to −7.3%; Real loss: 5.1–9.1% |
+ | 3–4× | Nominal: +0.4% to −35.8%; Real loss: 1.6–37.1% | Nominal: −0.1% to −52.8%; Real loss: 2.1–53.7% | Nominal: +1.0% to −8.8%; Real loss: 1.0–10.5% |
+ | 4–5× | Nominal: +0.2% to −36.1%; Real loss: 1.8–37.4% | Nominal: −0.3% to −53.1%; Real loss: 2.3–54.0% | Nominal: −5.5% to −11.5%; Real loss: 7.4–13.2% |
+ | >5× | Nominal: −0.1% to −36.5%; Real loss: 2.1–37.7% | Nominal: −0.6% to −53.3%; Real loss: 2.6–54.2% | Nominal: +0.8% to −15.5%; Real loss: 1.2–17.1% |
+
+
+
+Each year, new beneficiaries replace 4% of the modelled pension stock and enter at the reference income distribution. The comparison case assumes 2% inflation and the ordinary marginal indexation of 100% up to four minima, 90% between four and five and 75% thereafter. The change in pension income is then applied to the official public-spending projection, with a further 0.5% of GDP assumed for private pension payments. The 4% renewal rate is an assumption, and the combined spending series is only an approximation of the wider European measure.
+
+
+[INSERT CHART 10 — 10.png]
+
+
+Under these assumptions, combined expenditure reaches 14% in 2046, 2041 and 2036, respectively: 13.5% of GDP in public payments and 0.5% in private ones. Without the reforms, the corresponding ratios would be 17.30%, 17.60% and 16.93%. To isolate the pension effect, the GDP path is left unchanged. What happens after each endpoint would need a separate analysis.
+
+
+[INSERT CHART 11 — 11.png]
+
+
+In the balanced case, an existing €6,000 monthly pension ends at €3,540 real (€4,764 nominal; 41.0% real loss) after fifteen years. The corresponding figures for a €4,000 pension are €2,473 real (€3,328 nominal; 38.2% real loss), for €2,500 €1,798 real (€2,420 nominal; 28.1% real loss) and for €1,800 €1,483 real (€1,996 nominal; 17.6% real loss). Pensions of €500 and €1,000 retain their purchasing power throughout. For an existing €2,000 pension the cumulative real loss is 21.0% under Gradual, 21.3% under Balanced and 21.4% under Accelerated. Real losses rise with the initial pension and are greatest in the accelerated scenario. Even with the cumulative limits, the required adjustment would be substantial for middle-income pensioners.
+
+
+One practical complication is particularly important: high pensions earned through long careers and high contributions cannot be assumed to be unjustified simply because of their size. A full reform would need to distinguish earnings-related entitlements from contribution-based ones, protect vulnerable households and examine constitutional proportionality. The Constitutional Court’s judgment 52/2026 (https://www.cortecostituzionale.it/scheda-pronuncia/2026/52) concerns temporary indexation restrictions; it does not establish the legality of permanent or repeated nominal cuts of the magnitude simulated here. Less damaging combinations, such as tighter early-retirement eligibility, warrant separate actuarial costing before they could replace any of the reductions.
+
+
+What the reform buys the public budget
+
+
+At the end of the three paths, reaching 14% implies annual gross savings of €130.2 billion, €124.3 billion and €88.6 billion respectively, in the nominal euros of each endpoint (about €87.6 billion, €92.3 billion and €72.7 billion in 2026 purchasing power). The central case uses a 2.7% nominal GDP growth assumption from a rounded 2026 base of €2.315 trillion. These amounts are conditional on the severe pension-only calibration, not official forecasts or readily available savings.
+
+
+Reducing pension expenditure also reduces government tax revenue, since pension income is taxable. Assuming 60 cents of each euro of gross savings improves the public balance, endpoint net savings are €78.1 billion, €74.6 billion and €53.2 billion. This is a deliberately simple fiscal assumption; a person-level tax model would be needed for a budget score. Any amount reinvested in growth cannot simultaneously be booked as deficit reduction.
+
+
+[INSERT CHART 12 — 12.png]
+
+
+The deficit baseline uses the April 2026 DFP (https://documenti.camera.it/leg19/dossier/testi/DFP19.htm): 2.8% in 2027, 2.5% in 2028 and 2.1% in 2029. After that, non-pension spending, including interest, and baseline revenue are held constant as shares of GDP. Rising pension spending raises the conditional deficit. At the balanced scenario’s endpoint, retaining all modelled net savings would reduce the deficit from 3.70% to 1.54% of GDP. This conditional calculation for 2041 excludes consumption effects, interest savings and behavioural responses. Reinvesting the savings would change the balance.
+
+
+The part of the solution that lies outside pensions
+
+
+A route towards a smaller pension burden must ultimately combine pension reform with stronger economic growth. Increasing employment is one channel. Italy could close part of its participation gap by improving childcare, reducing barriers to women’s work, helping young workers enter stable employment, and addressing the labour-market weakness of the south. Higher employment can also improve the contribution base, rather than simply lowering a ratio through accounting.
+
+
+Productivity is another. Investment in skills, machinery, digital technology, infrastructure and more efficient firms can increase output per hour. Part of the fiscal space from pension reform could help fund that investment and lower barriers to employment. But a euro saved is not automatically a euro of extra output: the quality of spending, short-run demand effects and implementation matter. The calculations below show how much additional growth would be needed. The detailed growth programme is the subject of the next article.
+
+
+Regular, managed labour migration is a third channel. A programme aligned with genuine labour demand could increase the number of employed contributors, provided qualifications are recognised, employment is formal and integration works. The net fiscal effect depends on wages, employment, family composition, public-service costs and future pension rights. Immigration is not a perpetual solution to ageing, and its contribution must not be counted twice under both population and employment growth.
+
+
+Northern Europe also offers a financial lesson. In Denmark, the assets earmarked for retirement amount to more than twice annual GDP; in the Netherlands, about one and a half times. These savings finance future benefits through investment returns as well as contributions. Italy has a much smaller funded sector. Expanding it can diversify retirement financing, but the transition is costly: today’s workers must still help fund today’s pensioners while accumulating their own assets. Private pension payments also remain part of total retirement expenditure.
+
+
+[INSERT CHART 13 — 13.png]
+
+
+Finally, a spending review can improve the public balance by scrutinising low-value subsidies, procurement inefficiencies and programmes that do not demonstrate results. Such a review cannot simply be assigned a large arbitrary saving. Nor does cutting non-pension spending directly reduce the pension-expenditure-to-GDP ratio. The two fiscal objectives must be kept separate.
+
+
+How much faster would Italy need to grow?
+
+
+Once combined pension spending has fallen to 14% of GDP, reaching the European reference of 12.57% would require an economy 11.8% larger; reaching 12% would require 17.4% more output, assuming unchanged nominal public pension payments and a private share of 0.5% of GDP. If that extra growth is spread over a further twenty, fifteen or ten years, the annual compound rates above the baseline are 0.80%, 1.07% and 1.62%. The total increase is the same because all three pension reforms finish at 14%; the longer period simply spreads the growth over more years. At a common earlier date, a slower pension adjustment would leave a larger gap for growth to close. Against the baseline-to-12% gap at each pension endpoint, the pension reforms account for 62.3%, 64.3% and 59.5% of the adjustment. Higher wages, new pension entitlements and changing demographics would alter the growth required in practice.
+
+
+[INSERT CHART 14 — 14.png]
+
+
+The real question is how much of the adjustment should come from pension incomes and how much can come from a larger economy. The European average remains a useful point of comparison, even though countries differ in demographics and pension design.
+
+
+A sustainable pension system
+
+
+Italy’s pension bill reflects a combination of earnings-related benefits inherited from earlier decades, an ageing population, relatively low employment and slow productivity growth. The scope for reducing expenditure is limited by the need to protect the incomes of pensioners, particularly those on modest benefits.
+
+
+Reducing pension spending to 14% of GDP under the current growth projection would require substantial real losses, well beyond what indexation alone can deliver. Any further move towards 12% should come mainly from a larger economy. A carefully designed pension reform could still free resources for investment, employment and productivity, provided they are used well.
+
+
+Italy needs to distribute the costs of an ageing population fairly while expanding the productive economy that finances retirement. The scope of that task extends well beyond the annual indexation of pensions.
+
+
+Methodology and sources
+
+
+This independent scenario analysis uses a simplified model rather than individual actuarial records or an official budget assessment. Data vintage: 27 November 2026; the fiscal baseline deliberately uses the April DFP consistently, rather than combining fiscal vintages. The 2025 INPS headline data are used for context; the 2024 grouped distribution is used for modelling. The grouped amounts sum to €364.131bn, €1m below the published rounded total. The approximation may understate or overstate exposure within classes and includes benefits outside the likely legal scope. No individual administrative records were used.
+
+
+The research files contain the grouped inputs, Python model, annual results, individual pension trajectories and the full adjustment schedule. The central assumptions are 2% inflation, 4% annual beneficiary renewal, 2.7% nominal GDP growth and 60% net fiscal retention. Holding the balanced policy fixed and varying renewal from 0% to 6% at 2% inflation gives an endpoint range of 13.87–14.07%. The annual rates for Gradual and Balanced are calibrated to equal fractions of their baseline gaps. The Accelerated schedule is calibrated to spread the adjustment more evenly over its ten years, subject to the same endpoint and ordered cumulative real losses. Annual marginal rates may cross, although final real losses remain progressive. Grouped data cannot identify individual pension entitlements, mortality by income, tax liabilities or behavioural responses. The European reference is held at its observed 2024 level.
+
+
+Primary references: Italian Parliament, Documento di finanza pubblica 2026 (https://documenti.camera.it/leg19/dossier/testi/DFP19.htm); Eurostat, ESSPROS pension expenditure (https://ec.europa.eu/eurostat/databrowser/view/spr_exp_pens/default/table?lang=en); INPS, 2025 beneficiaries and benefits (https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.10.osservatorio-su-prestazioni-pensionistiche-e-beneficiari-i-dati-2025.html); INPS, 2024 grouped distribution (Table 7) (https://servizi2.inps.it/servizi/osservatoristatistici/api/getAllegato/?idAllegato=1007); OECD, public and private benefits (https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/private-expenditure-on-pensions_0b7f2d41.html); OECD, retirement assets (https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/assets-earmarked-for-retirement_089c3f13.html); OECD, replacement rates (https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/net-pension-replacement-rates_a7a9e376.html); Eurostat, employment statistics (https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_-_annual_statistics).

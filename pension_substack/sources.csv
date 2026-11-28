@@ -1,0 +1,19 @@
+source,url,reference_period,use,validation_status
+DFP April 2026,https://documenti.camera.it/leg19/dossier/testi/DFP19.htm,2026,Public spending baseline and pension projection,central 2041 anchor checked; original vintage retained
+Eurostat ESSPROS,https://ec.europa.eu/eurostat/databrowser/view/spr_exp_pens/default/table?lang=en,2024,Pension expenditure share,dataset reference; not fresh API extraction
+Silver Data Lab,https://www.silverdatalab.com/studies/pension-spending-in-the-eu,2024,ESSPROS 15.85 and 12.57,secondary extraction checked
+Eurostat old-age pensions Figure 5,https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/36405.pdf?v=1493488528823005,2023,Old-age expenditure per beneficiary in euros and PPS,figure checked; excludes anticipated and partial pensions
+Eurostat salary,https://ec.europa.eu/eurostat/databrowser/view/nama_10_fte/default/table?lang=en,2023,Gross full-time adjusted salaries,2023 vintage reproduced by secondary extraction
+2023 salary extraction,https://www.fondazionedivittorio.it/sites/default/files/articles-attachments/2024-11/DDN_MUR_Lavoro-Povero_13nov2024.pdf,2023,Italy 32749 Denmark 67604 Germany 50998,secondary reproduction of Eurostat; not individual replacement rate
+Eurostat employment,https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_-_annual_statistics,2025,Employment rates by sex,checked
+Istat productivity,https://www.istat.it/comunicato-stampa/misure-di-produttivita-anni-1995-2024/,1995–2024,Labour productivity +0.3% per year,checked
+Istat labour history,https://www.istat.it/produzione-editoriale/lavoro/,1977–2025,Centre-north/south gap,checked
+INPS 2025 beneficiaries,https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.10.osservatorio-su-prestazioni-pensionistiche-e-beneficiari-i-dati-2025.html,2025,Benefits and beneficiaries,headline checked
+INPS grouped distribution,https://servizi2.inps.it/servizi/osservatoristatistici/api/getAllegato/?idAllegato=1007,2024,Table 7 group counts and amounts,inherited inputs; no fresh row-by-row extraction
+INPS 2026 minimum,https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.12.pensioni-2026-i-nuovi-importi-e-le-date-di-pagamento.html,2026,Minimum 611.85 and indexation,checked
+Draft 2027 Budget Article 55,https://documenti.camera.it/leg19/dossier/Testi/ID0016vol1.htm,2026,Indexation and net savings,proposal status and estimate checked
+MEF decree 13 November 2026,https://www.gazzettaufficiale.it/eli/id/2026/11/24/26A06133/SG,2026,Provisional 2027 indexation 3.2%,checked
+Constitutional Court,https://www.cortecostituzionale.it/scheda-pronuncia/2026/52,2026,Temporary indexation restrictions,checked; not validation of nominal reductions
+OECD public and private,https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/private-expenditure-on-pensions_0b7f2d41.html,2025 publication,Combined pension benefits,central comparison checked
+OECD replacement,https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/net-pension-replacement-rates_a7a9e376.html,2025 publication,Future net replacement rates,central comparison checked
+OECD assets,https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/assets-earmarked-for-retirement_089c3f13.html,2025 publication,Funded pension assets,central comparison checked

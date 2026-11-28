@@ -1,0 +1,27 @@
+# Revision 1 — 27 November 2026
+
+Baseline: `Italy_Pension_Substack_Kit(1).zip` (original archive unchanged).
+
+- Preserved title, subtitle, 12 section headings, 46 paragraph positions, 14 figure positions, English editorial tone, HTML design and Substack copying workflow. 27 paragraphs including the dateline are textually unchanged; eight figures are byte-identical.
+- Added actual old-age pension income, PPS, cross-sectional salary comparisons, and targeted labour/productivity context within existing paragraphs.
+- Clarified the ordinary marginal indexation rules and distinguished the draft 2027 budget from enacted law. No fiscal-vintage change.
+- Retained original scenario durations and lifetime real-loss caps; renamed Structural to Balanced. Replaced differing endpoint targets with 14% combined expenditure in each scenario at 2036, 2041 or 2046, with baseline GDP fixed.
+- Tested three-minimum protection and indexation-only feasibility. The original caps prevent two scenarios reaching the common target with three protected minima even in the extreme bound. The common two-minimum floor is therefore used, as authorised. All higher blocks are recalculated annually. A linear phase-in of progressive additional nominal reductions is calibrated separately, not presumed feasible as legislation.
+- Reported nominal and real pension outcomes, fiscal savings and a separate static denominator calculation. Removed preallocated shares; derived them from the endpoint gap. No growth dividend is assumed in the pension-only model.
+- Added CSVs for the annual policy schedule, feasibility, individual trajectories and source register. See VALIDATION.md for scope and limits.
+
+# Revision 2 — Editorial and distributional correction
+
+Baseline: Revision 1 (`Italy_Pension_Substack_Kit_Final.zip`).
+
+- Preserved the title, subtitle, 12 sections, 46 paragraphs including dateline, and 14 figure positions. Two headings were lightly rephrased, along with editorial wording; nine unaffected figures are byte-identical to Revision 1.
+- Added one table displaying the annual ranges of inflation recognition and scheduled real loss for each scenario and marginal block; the text reports nominal rates. Removed the requested AI sentence from the article's methodology.
+- Replaced independent single-scale calibrations with an annual gap-closure calibration and tighter cumulative loss limits. Gradual, Balanced and Accelerated now have total-entry real-loss ceilings of 35%, 41%, 42% (within the previous ceilings) and excess-entry ceilings of 54%, 55%, 57% on the initial amount above two minimum pensions. All cohorts face the same calendar-year marginal rules. Additional nominal cuts are applied to the unprotected portion, with progressive inflation recognition. Gradual and Balanced close equal fractions of the original gap each year; Accelerated front-loads the adjustment (power 0.05), as required by this calibration to order cumulative losses while still hitting the target at its own endpoint.
+- Added €500 and €2,000 examples and regression checks for progressivity, real loss ordering and protected incomes. Corrected chart 11, and regenerated the affected trajectories, deficit chart and CSVs. Endpoint 14% targets and corresponding fiscal savings remain unchanged.
+- Clarified that chart 14 compares identical 17.39% total GDP uplifts over illustrative further periods of 20/15/10 years, rather than different aggregate growth requirements. No growth feedback was added.
+
+# Revision 3
+
+- Smoothed the Accelerated trajectory while preserving the 2036 endpoint, 14% target and ordered cumulative real losses. Gradual and Balanced unchanged.
+- Simplified annual marginal-rate table: positive nominal adjustments expressed as a share of inflation, zero as freeze, negative adjustments as nominal cuts. Real losses remain explicit.
+- Updated affected model outputs, narrative and charts only.
